@@ -6,7 +6,7 @@ or anybody else who holds rights in *Star Trek* or the game. All names and trade
 A new engine for *Star Trek: Deep Space Nine – Dominion Wars* (2001), written in C# for Godot 4.8. **It contains no game data: you need your own
 complete installation of the game.** Nothing in it is changed or copied.
 
-<!-- TRAILER: put the link here -->
+**[Watch the trailer](https://github.com/TheDoctor200/dominion-wars-godot/releases/download/v0.9.0/DominionWars_Trailer_1080p.mp4)** (1:29) or the [short version](https://github.com/TheDoctor200/dominion-wars-godot/releases/download/v0.9.0/DominionWars_Short_1080x1920.mp4) (0:26).
 
 ## Install
 1. Have the game installed completely. Needed: `ds9dw.exe`, `rs/Bolts/ds9blt.blt`, `rs/Bolts/ds9dat.blt` and `rs/Missions/shipcapt.mis`. Without
