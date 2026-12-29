@@ -1,0 +1,9 @@
+.godot/
+bin/
+obj/
+/build/
+*.blt
+*.bik
+*.pod
+*.log
+/shots/
